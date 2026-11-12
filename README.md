@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0009-palindrome-number) |
+| [0231-power-of-two](https://github.com/sakshibhatt2006/LeetCode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/sakshibhatt2006/LeetCode/tree/master/2235-add-two-integers) |
 ## Dynamic Programming
@@ -16,9 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/sakshibhatt2006/LeetCode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0509-fibonacci-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/sakshibhatt2006/LeetCode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
