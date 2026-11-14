@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/sakshibhatt2006/LeetCode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0268-missing-number) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sakshibhatt2006/LeetCode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -68,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0169-majority-element) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
