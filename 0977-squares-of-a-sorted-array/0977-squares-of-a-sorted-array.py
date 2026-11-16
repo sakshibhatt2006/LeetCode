@@ -1,23 +1,13 @@
 class Solution(object):
     def sortedSquares(self, nums):
         n = len(nums)
-        l = 0
-        r = n - 1
-        k = n - 1
 
-        res = [0] * n
+        for i in range(n):
+            nums[i] = nums[i] * nums[i]
 
-        while l <= r:
-            if abs(nums[l]) > abs(nums[r]):
-                res[k] = nums[l] * nums[l]
-                l += 1
-            else:
-                res[k] = nums[r] * nums[r]
-                r -= 1
+        nums.sort()
 
-            k -= 1
-
-        return res
+        return nums
         """
         :type nums: List[int]
         :rtype: List[int]
