@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sakshibhatt2006/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0027-remove-element) |
 | [0169-majority-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0268-missing-number) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0027-remove-element) |
 | [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 ## Prefix Sum
 |  |
