@@ -6,8 +6,6 @@ class Solution(object):
             if nums[i] != 0:
                 nums[j], nums[i] = nums[i], nums[j]
                 j += 1
-
-
         """
         :type nums: List[int]
         :rtype: None Do not return anything, modify nums in-place instead.
