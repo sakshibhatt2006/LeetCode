@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sakshibhatt2006/LeetCode/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/sakshibhatt2006/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sakshibhatt2006/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sakshibhatt2006/LeetCode/tree/master/1672-richest-customer-wealth) |
@@ -56,15 +57,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sakshibhatt2006/LeetCode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/sakshibhatt2006/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/sakshibhatt2006/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/sakshibhatt2006/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -84,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0027-remove-element) |
 | [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sakshibhatt2006/LeetCode/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/sakshibhatt2006/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Prefix Sum
 |  |
 | ------- |
