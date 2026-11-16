@@ -8,7 +8,7 @@ class Solution(object):
         res = [0] * n
 
         while l <= r:
-            if abs(nums[l]) > abs(nums[r]):
+            if (nums[l]*nums[l]>nums[r]*nums[r]):
                 res[k] = nums[l] * nums[l]
                 l += 1
             else:
