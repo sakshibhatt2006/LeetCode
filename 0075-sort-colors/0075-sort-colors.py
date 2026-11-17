@@ -1,30 +1,21 @@
 class Solution(object):
     def sortColors(self, nums):
-        zeros = 0
-        ones = 0
-        twos = 0
+        l=0
+        r=len(nums)-1
+        m=0
+        while m<=r:
+            if nums[m]==0:
+                nums[m],nums[l]=nums[l],nums[m]
+                l+=1
+                m+=1
 
-        for i in range(len(nums)):
-            if nums[i] == 0:
-                zeros += 1
-            elif nums[i] == 1:
-                ones += 1
-            elif nums[i] == 2:
-                twos += 1
+            elif nums[m] == 1:
+                m += 1
 
-        for j in range(0, zeros):
-            nums[j] = 0
-
-        for j in range(zeros, zeros + ones):
-            nums[j] = 1
-
-        for j in range(zeros + ones, zeros + ones + twos):
-            nums[j] = 2
+            else:
+                nums[m], nums[r] = nums[r], nums[m]
+                r-=1
         
-
-     
-
-
         """
         :type nums: List[int]
         :rtype: None Do not return anything, modify nums in-place instead.
