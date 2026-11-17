@@ -7,25 +7,22 @@ class Solution(object):
         for i in range(len(nums)):
             if nums[i] == 0:
                 zeros += 1
-            if nums[i] == 1:
+            elif nums[i] == 1:
                 ones += 1
-            if nums[i] == 2:
+            elif nums[i] == 2:
                 twos += 1
 
         for j in range(0, zeros):
             nums[j] = 0
-        for j in range(zeros,zeros+ones):
-            nums[j]=1
-        for j in range(zeros,zeros+ones+twos):
-            nums[j]=2
-             
-        
 
         for j in range(zeros, zeros + ones):
             nums[j] = 1
 
         for j in range(zeros + ones, zeros + ones + twos):
             nums[j] = 2
+        
+
+     
 
 
         """
