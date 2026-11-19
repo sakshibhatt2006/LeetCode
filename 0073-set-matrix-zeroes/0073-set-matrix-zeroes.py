@@ -1,26 +1,52 @@
 class Solution(object):
     def setZeroes(self, matrix):
-        m=len(matrix)
-        n=len(matrix[0])
-        rows=set()
-        cols=set()
+        m = len(matrix)
+        n = len(matrix[0])
+
+        first_row = False
+        first_col = False
+
+        # Check first row
+        for j in range(n):
+            if matrix[0][j] == 0:
+                first_row = True
+
+        # Check first column
         for i in range(m):
+            if matrix[i][0] == 0:
+                first_col = True
+
+        # Mark rows and columns
+        for i in range(1, m):
+            for j in range(1, n):
+                if matrix[i][j] == 0:
+                    matrix[i][0] = 0
+                    matrix[0][j] = 0
+
+        # Set marked rows to zero
+        for i in range(1, m):
+            if matrix[i][0] == 0:
+                for j in range(n):
+                    matrix[i][j] = 0
+
+        # Set marked columns to zero
+        for j in range(1, n):
+            if matrix[0][j] == 0:
+                for i in range(m):
+                    matrix[i][j] = 0
+
+        # Handle first row
+        if first_row:
             for j in range(n):
-                if matrix[i][j]==0:
-                    rows.add(i)
-                    cols.add(j)
-        for i in range(m):
-            for j in range(n):
-                if i in rows or j in cols:
-                    matrix[i][j]=0
+                matrix[0][j] = 0
+
+        # Handle first column
+        if first_col:
+            for i in range(m):
+                matrix[i][0] = 0
+       
 
 
-
-        """
-        :type matrix: List[List[int]]
-        :rtype: None Do not return anything, modify matrix in-place instead.
-        """
-        
 
         """
         :type matrix: List[List[int]]
