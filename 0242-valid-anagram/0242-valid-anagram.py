@@ -16,7 +16,8 @@ class Solution(object):
 
             dict[ch]-=1
 
-            if dict[ch] < 0:
+        for v in dict.values():
+            if v>0:
                 return False
 
         return True
