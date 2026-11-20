@@ -1,7 +1,15 @@
 class Solution(object):
     def isPalindrome(self, s):
-        s="".join(ch.lower() for ch in s if ch.isalnum())
-        return s==s[::-1]
+        new_str=""
+
+        for ch in s:
+            if ch.isalnum():
+                new_str+=ch.lower()
+
+        if new_str==new_str[::-1]:
+            return True
+        else:
+            return False
         """
         :type s: str
         :rtype: bool
