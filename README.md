@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/sakshibhatt2006/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0643-maximum-average-subarray-i](https://github.com/sakshibhatt2006/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/sakshibhatt2006/LeetCode/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/sakshibhatt2006/LeetCode/tree/master/0739-daily-temperatures) |
 | [0766-toeplitz-matrix](https://github.com/sakshibhatt2006/LeetCode/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/sakshibhatt2006/LeetCode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/sakshibhatt2006/LeetCode/tree/master/0867-transpose-matrix) |
@@ -265,8 +266,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/sakshibhatt2006/LeetCode/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/sakshibhatt2006/LeetCode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/sakshibhatt2006/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/sakshibhatt2006/LeetCode/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sakshibhatt2006/LeetCode/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/sakshibhatt2006/LeetCode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
