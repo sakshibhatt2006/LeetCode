@@ -6,14 +6,17 @@
 
 class Solution(object):
     def detectCycle(self, head):
-        seen=set()
-        curr=head
-        while curr:
-            if curr in seen:
-                return curr
-            seen.add(curr)
-            curr=curr.next
-        return None
+        slow=head
+        fast=head
+        while fast and fast.next:
+            slow=slow.next
+            fast=fast.next.next
+            if slow==fast:
+                slow=head
+                while slow!=fast:
+                    slow=slow.next
+                    fast=fast.next
+                return slow
         """
         :type head: ListNode
         :rtype: ListNode
