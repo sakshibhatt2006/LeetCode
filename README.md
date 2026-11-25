@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/sakshibhatt2006/LeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/sakshibhatt2006/LeetCode/tree/master/0048-rotate-image) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sakshibhatt2006/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/sakshibhatt2006/LeetCode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/sakshibhatt2006/LeetCode/tree/master/0263-ugly-number) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/sakshibhatt2006/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sakshibhatt2006/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sakshibhatt2006/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/sakshibhatt2006/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sakshibhatt2006/LeetCode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/sakshibhatt2006/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/sakshibhatt2006/LeetCode/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/sakshibhatt2006/LeetCode/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sakshibhatt2006/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/sakshibhatt2006/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/sakshibhatt2006/LeetCode/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
