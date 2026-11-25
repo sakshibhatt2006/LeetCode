@@ -3,25 +3,27 @@
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-class ListNode(object):
-    def __init__(self, val=0, next=None):
-        self.val = val
-        self.next = next
 class Solution(object):
     def isPalindrome(self, head):
-        previous=None
-        current=head
-        while current:
-            current.previous=previous
-            previous=current
-            current=current.next
-        left=previous
-        right=head
-        while left and right:
-            if left.val!=right.val:
+        slow=head
+        fast=head
+        while fast and fast.next:
+            slow=slow.next
+            fast=fast.next.next
+        prev=None
+        curr=slow
+        while curr:
+            rem=curr.next
+            curr.next=prev
+            prev=curr
+            curr=rem
+        i=head
+        j=prev
+        while j:
+            if i.val!=j.val:
                 return False
-            left=left.previous
-            right=right.next
+            i=i.next
+            j=j.next
         return True
         """
         :type head: Optional[ListNode]
