@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/sakshibhatt2006/LeetCode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshibhatt2006/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0643-maximum-average-subarray-i](https://github.com/sakshibhatt2006/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/sakshibhatt2006/LeetCode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/sakshibhatt2006/LeetCode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/sakshibhatt2006/LeetCode/tree/master/0739-daily-temperatures) |
 | [0766-toeplitz-matrix](https://github.com/sakshibhatt2006/LeetCode/tree/master/0766-toeplitz-matrix) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/sakshibhatt2006/LeetCode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/sakshibhatt2006/LeetCode/tree/master/0059-spiral-matrix-ii) |
+| [0682-baseball-game](https://github.com/sakshibhatt2006/LeetCode/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/sakshibhatt2006/LeetCode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/sakshibhatt2006/LeetCode/tree/master/0867-transpose-matrix) |
 ## String
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/sakshibhatt2006/LeetCode/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sakshibhatt2006/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/sakshibhatt2006/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/sakshibhatt2006/LeetCode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/sakshibhatt2006/LeetCode/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
