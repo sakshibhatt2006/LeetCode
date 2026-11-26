@@ -240,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/sakshibhatt2006/LeetCode/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/sakshibhatt2006/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sakshibhatt2006/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1544-make-the-string-great](https://github.com/sakshibhatt2006/LeetCode/tree/master/1544-make-the-string-great) |
 ## Queue
 |  |
 | ------- |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/sakshibhatt2006/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/sakshibhatt2006/LeetCode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/sakshibhatt2006/LeetCode/tree/master/0739-daily-temperatures) |
+| [1544-make-the-string-great](https://github.com/sakshibhatt2006/LeetCode/tree/master/1544-make-the-string-great) |
 ## Bracket Sequences
 |  |
 | ------- |
