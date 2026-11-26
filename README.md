@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/sakshibhatt2006/LeetCode/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/sakshibhatt2006/LeetCode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/sakshibhatt2006/LeetCode/tree/master/0867-transpose-matrix) |
+| [2390-removing-stars-from-a-string](https://github.com/sakshibhatt2006/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## String
 |  |
 | ------- |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/sakshibhatt2006/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sakshibhatt2006/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/sakshibhatt2006/LeetCode/tree/master/1544-make-the-string-great) |
+| [2390-removing-stars-from-a-string](https://github.com/sakshibhatt2006/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Queue
 |  |
 | ------- |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/sakshibhatt2006/LeetCode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/sakshibhatt2006/LeetCode/tree/master/0739-daily-temperatures) |
 | [1544-make-the-string-great](https://github.com/sakshibhatt2006/LeetCode/tree/master/1544-make-the-string-great) |
+| [2390-removing-stars-from-a-string](https://github.com/sakshibhatt2006/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
