@@ -1,16 +1,26 @@
 class Solution(object):
     def search(self, nums, target):
+        n=len(nums)
         l=0
-        r=len(nums)-1
+        r=n-1
+        
         while l<=r:
             m=(l+r)//2
+
             if nums[m]==target:
                 return m
-            if nums[m]<target:
+
+            elif nums[m]<target:
                 l=m+1
             else:
                 r=m-1
+
         return -1
+
+            
+
+
+
 
         """
         :type nums: List[int]
