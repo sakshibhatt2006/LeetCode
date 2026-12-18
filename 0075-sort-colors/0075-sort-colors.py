@@ -1,21 +1,18 @@
 class Solution(object):
     def sortColors(self, nums):
-        l=0
-        r=len(nums)-1
-        m=0
-        while m<=r:
-            if nums[m]==0:
-                nums[m],nums[l]=nums[l],nums[m]
-                l+=1
-                m+=1
-
-            elif nums[m] == 1:
-                m += 1
-
+        low=0
+        mid=0
+        high=len(nums)-1
+        while mid<=high:
+            if nums[mid]==0:
+                nums[low],nums[mid]=nums[mid],nums[low]
+                low+=1
+                mid+=1
+            elif nums[mid]==1:
+                mid+=1
             else:
-                nums[m], nums[r] = nums[r], nums[m]
-                r-=1
-        
+                nums[high],nums[mid]=nums[mid],nums[high]
+                high-=1
         """
         :type nums: List[int]
         :rtype: None Do not return anything, modify nums in-place instead.
